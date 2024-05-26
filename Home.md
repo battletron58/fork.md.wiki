@@ -155,6 +155,8 @@ Linea with 35 of the 39 wallets present with the same tx 3 days apart.
 Cluster + same on-chain activity at the same time, this is without a doubt a sybil operation.
 
 
+![Capture d’écran 2024-05-27 à 01 44 50](https://github.com/battletron58/fork.md/assets/170870109/15d90c68-bd24-4cd9-a99f-922e6a7597c3)
+
 
 
 
