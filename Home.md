@@ -96,3 +96,77 @@ the addresses in each gen have exactly the same transactions
 The addresses also all have similar ENS.
 
 The address share the same CEX deposit address, are part of a cluster with multiple links between one another, and have the same on-chain activity. This is a big scale sybil operation, probably the result of scripts.
+
+## CLUSTER 2
+
+
+The first 11 addresses of the cluster share the same Binance deposit address 0xcBEbC0b4273ea6e1478D2c3d14545bAc0BCDA4D3. The rest are linked to numerous addresses of the cluster, multiple times.
+
+
+```
+0xff6a726f83286d8f54273b5b816762dfee47419d
+0xbf5310fae4d7a0c6df0452bcda09aefa2748ad59
+0x1fb9580e0b19956b90351c825ae7819f1ee0257b
+0xe4036aca909cd049f9a7b7333961e1c1db7fb35c
+0xff36b9cb75c9178841d8b75baf9776bfa59fbe9d
+0xf3aa68cadb8f25ad25b054841df221d234b8b374
+0x29ff9cf03488c843e5ec55a5517ccddb849d1e98
+0xa218d0ce0693c41a96f58667ba34f5f489e75628
+0x81cec7a198d6cf03b9838511a33247fb7d4a68c7
+0x35e42e5e4e21122573e9071877be887fe3bf76d7
+0x6ec8b8cec5645066fda40c6c6d6c3b749a565755
+
+0x73342f619780312b3f6d85af48c64aaf8c32315d
+0xa0b0e61e3eafee16b8fa30d97bc49f4151070b43
+0x5a3533bc8606bcdaaa0a2ac6e8b5d81c9c634994
+0x4d588b27603d9b8fe28989a2bbdf0df2cb7dec56
+0x175124a26cd4a1213c351c1a95c23d114543cd49
+0xe597d96afa6f15af67a72477b62464a7168bf8ff
+0xd2881cda4aca733e5ba73b75196913e4a1c9d916
+0x0d5901ecad0bc8786a9b6fa53a19ce465ccba199
+0x98e640296317a9f5ab7078ebeb7e685da030a19a
+0x63283283e5dda71059595789246ec09ec624d92f
+0x9b2855918fff918739d96b1d930b1b3e3a0a9500
+0xd633e9a50647707279dc8aa4c20f57959cf4c393
+0x1c139649763b154b18a3407dbbc7c29c63f8e0e6
+0x0f5d4386d169757603890b5e31c2855a752ce3fa
+0xb7af9add135a1ac4e6a739f7c027abe4071d9ef2
+0x3c8d349e229941885949e846410bd0df7e663118
+0x09d20328ab7c1ef1be0348e49beadcff972f1da4
+0x39cc43b3068a208ae87042f927fb53b85586c654
+0x5d2b49dd577a65bb18208fb7e9be307f4b028a20
+0x345ebd1b3c20a7c249f9a8f1b6fcde7e531f2985
+0xbdc5e1346f84ad123fa6dae0e39ad1045979f840
+0x2bab2e743a32a054eae3f26bd921f13116ee4f7a
+0xbec5c94c0ce7a6b27e5d43d8b0da2701d6393537
+0x3d0cd6508fd2a1baee0a0c7f596d63e23676616a
+0x7345baac1f54eb1d0218d7a5d1c842bef40ad475
+0x01362d5923530672d6a887ccdfc8b156cee97824
+0xeb4413d6ac1b0225523eeb00f1dd4c1d733621dd
+0xbfc33cb98babcf67b4e6dd6aa3b704b58faae089
+```
+
+
+
+a uses scroll on all these addresses in the space of a few days.
+Did the same with polygonzkevm
+Linea with 35 of the 39 wallets present with the same tx 3 days apart.
+
+Cluster + same on-chain activity at the same time, this is without a doubt a sybil operation.
+
+
+
+
+
+</details>
+
+https://scrollscan.com/tx/0x6c1f1ad3eba0b92dda2f60bb0975c0c644897ca24439e4044f003ed0d403a852
+https://scrollscan.com/tx/0xa589220e28ba60b0d1bd12607c917b93841229a66a5de6f2873b8363975a7e18
+https://scrollscan.com/tx/0x707f0770239301395306285eb9fb6670f13e69b725ce86a01b9dd7946477f7de
+https://scrollscan.com/tx/0xa6ef816118e018718a0110c25fd8f3374963837a1c7b05de717f957ddd459f41
+https://scrollscan.com/tx/0x232cb486c81af7ed7bfb8b72fa0c51d025bce43c9a340ed45978e2dbebae49e2
+https://scrollscan.com/tx/0x232cb486c81af7ed7bfb8b72fa0c51d025bce43c9a340ed45978e2dbebae49e2
+https://scrollscan.com/tx/0x9800124f45e1808cdf480d6a29b347554d0b2d174e443ae5993d016ad70695b0
+https://scrollscan.com/tx/0x0bc9ff70123e3fe90df8ac3ae9d154627862e47cad39d55eed6e78920d1605a3
+https://scrollscan.com/tx/0xd975260e986eb552ed4b5830b677a4c7836c37b94ef53a2941e74cbf1a07497f
+etc...
