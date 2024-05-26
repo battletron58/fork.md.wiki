@@ -100,7 +100,7 @@ The address share the same CEX deposit address, are part of a cluster with multi
 ## CLUSTER 2
 
 
-The first 11 addresses of the cluster share the same Binance deposit address 0xcBEbC0b4273ea6e1478D2c3d14545bAc0BCDA4D3. The rest are linked to numerous addresses of the cluster, multiple times.
+The first 11 addresses of the cluster share the same Binance deposit address 0x7bd8cE0583573924039485a9F5A12D12A5f184b3. The rest are linked to numerous addresses of the cluster, multiple times.
 
 
 ```
