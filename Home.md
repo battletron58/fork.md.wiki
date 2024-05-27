@@ -447,4 +447,58 @@ it couldn't be simpler
 ![Capture d’écran 2024-05-27 à 14 23 27](https://github.com/battletron58/fork.md/assets/170870109/5e7345e8-9529-4b68-ac8b-49341b7b0b29)
 ![Capture d’écran 2024-05-27 à 14 23 21](https://github.com/battletron58/fork.md/assets/170870109/6df93835-3fb9-4ebf-9efc-de1943f9eaba)
 
+## CLUSTER 8
+
+Th addresses of the cluster share the same Binance deposit address 0x2C8F2569A9e536c547e9670d16e85cf24cD556d3. 
+
+The rest are linked to numerous addresses of the cluster for the last one 
+
+```
+0x8a3b941ab9ae447ebbb7391abbc2bf8cf478215f
+0x22f45d561b9c529a5aa7ae8bbfcdc2b455e4a1f2
+0xba71005f63f9d43ec3ae8ad35a06e6a6776215ae
+0x752bb532909febba3f95a7f80dca359a64c047f8
+0xcb53792634b7a3b0142b593847c7f0c225ca849b
+0xb9ce3f996b6be611cdfb5d17baef9dd9f47f7dae
+0x0f19587dd9d366c2612eabc612b1ea77c8600a84
+0x44b9e22bf060cec2192341b874b7ad834f44ffae
+0x20aeaaa56836a825dcc707b99c0cca7ae1e646d6
+0x7896b4a47b7d848e064c5d4e3290c136e313b6ce
+0xde49209498cd76cb1c01cf3a69928d1de4e7c700
+0x16c04ef5b152fc570b61e9c0496bb279f8967e3e
+0x48c9b948e02831b92dda6198643e50b9beac19a7
+0x066f0629a112d905498bdbae2e37b2efb7ffa02d
+0xaeb46464e826f3861b6a42af9aa7922246aa013a
+0x7cf2279eca08609a7eb853656e5358321b629cc2
+0x66995df220f5f931d97118aec7a6f563e6a72328
+0xb7660bfd17e4e84807bba0266e8716649c9add3d
+0xb098c7c05fbb6a8feec68192413ecfea005fb5f8
+0x4f58a42a02c6737e13904ad4b3554a729264ea5d
+0x7456e8119f4395397a3b39df540a39932bef8ff4
+0xb12cac139e8aa8c1b1489af645adb54316d87560
+0xb0d14e058ecc7398672773b02c6bb1b3b30e5e04
+0xa47a858fa09afbf3d83b49bed3f5ee86aa569aa5
+
+0x6ea158145907a1fac74016087611913a96d96624
+```
+![Uploading Capture d’écran 2024-05-27 à 20.10.43.png…]()
+![Capture d’écran 2024-05-27 à 20 12 10](https://github.com/battletron58/fork.md/assets/170870109/4e50985d-4b70-4043-9ad0-2a17870aed6d)
+![Capture d’écran 2024-05-27 à 20 12 00](https://github.com/battletron58/fork.md/assets/170870109/6dec200c-a7b9-4207-91f7-bbd02cb9bfef)
+![Capture d’écran 2024-05-27 à 20 11 55](https://github.com/battletron58/fork.md/assets/170870109/1319dca8-04b1-4003-a572-2a9e35566080)
+![Capture d’écran 2024-05-27 à 20 11 49](https://github.com/battletron58/fork.md/assets/170870109/9190400a-795a-4f8f-b5df-d311e3038db3)
+![Capture d’écran 2024-05-27 à 20 11 43](https://github.com/battletron58/fork.md/assets/170870109/244d41c5-c318-4dd2-93ed-1094f2969b5f)
+![Capture d’écran 2024-05-27 à 20 11 38](https://github.com/battletron58/fork.md/assets/170870109/cba516e9-d277-43aa-ab2e-9b8740fe2070)
+![Capture d’écran 2024-05-27 à 20 11 32](https://github.com/battletron58/fork.md/assets/170870109/fc176c81-4398-4246-a9e7-0191c5dc7018)
+![Capture d’écran 2024-05-27 à 20 11 27](https://github.com/battletron58/fork.md/assets/170870109/4e2dc64e-2755-415c-96aa-741304a2d995)
+![Capture d’écran 2024-05-27 à 20 11 21](https://github.com/battletron58/fork.md/assets/170870109/c99678ac-e6b7-479d-b00c-aeaed567a86e)
+![Capture d’écran 2024-05-27 à 20 11 16](https://github.com/battletron58/fork.md/assets/170870109/3e168a90-ed63-4dd5-a2a1-503435fb0bf5)
+![Capture d’écran 2024-05-27 à 20 11 09](https://github.com/battletron58/fork.md/assets/170870109/5c217cb0-b36d-4026-b737-40d14ad155be)
+![Capture d’écran 2024-05-27 à 20 11 03](https://github.com/battletron58/fork.md/assets/170870109/29dbabf7-6632-43bd-9ee0-60e952016b5a)
+
+## CLUSTER 9
+
+Th addresses of the cluster share the same Binance deposit address . 
+
+The rest are linked to numerous addresses of the cluster for the last one 
+
 
