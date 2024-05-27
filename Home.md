@@ -37,7 +37,7 @@ This following section is an rotation of the list of the addresses of the cluste
 
 
 
-## CLUSTER 0
+## CLUSTER 1
 
 The addresses of the cluster share the same OKX deposit address 0x3422F9A4Dd4B8801067CF5ca698EFc2db91A02d1
 
@@ -104,7 +104,7 @@ We can see that the person has exactly the same TX whether it is on stargate, zk
 
 
 
-## CLUSTER 1
+## CLUSTER 2
 
 
 The first 15 addresses of the cluster share the same Binance deposit address 0xcBEbC0b4273ea6e1478D2c3d14545bAc0BCDA4D3. The rest are linked to numerous addresses of the cluster, multiple times.
@@ -160,7 +160,7 @@ The addresses also all have similar ENS.
 
 The address share the same CEX deposit address, are part of a cluster with multiple links between one another, and have the same on-chain activity. This is a big scale sybil operation, probably the result of scripts.
 
-## CLUSTER 2
+## CLUSTER 3
 
 
 The first 11 addresses of the cluster share the same Binance deposit address 0x7bd8cE0583573924039485a9F5A12D12A5f184b3. The rest are linked to numerous addresses of the cluster, multiple times.
@@ -237,7 +237,7 @@ https://scrollscan.com/tx/0xd975260e986eb552ed4b5830b677a4c7836c37b94ef53a2941e7
 etc...
 
 
-#CLUSTER 3
+#CLUSTER 4
 
 
 ```
@@ -300,7 +300,7 @@ You can rewrite  all his wallets like that, because he linked them all in the en
 ![Capture d’écran 2024-05-27 à 02 34 27](https://github.com/battletron58/fork.md/assets/170870109/83b7b2b4-1256-4ac1-88a4-14628fbda656)
 ![Capture d’écran 2024-05-27 à 02 34 16](https://github.com/battletron58/fork.md/assets/170870109/db8265b9-fb22-4246-9c42-bdf59619dd80)
 
-# CLUSTER 4
+# CLUSTER 5
 
 
 
@@ -361,7 +361,7 @@ each time, on all addresses, he performed all his transactions within the same t
 ![Capture d’écran 2024-05-27 à 03 33 27](https://github.com/battletron58/fork.md/assets/170870109/1dc90c57-f896-4a3e-b01c-a3a9e49a4672)
 ![Capture d’écran 2024-05-27 à 03 33 18](https://github.com/battletron58/fork.md/assets/170870109/d71264e6-68f8-4dfe-9b04-50164b50a924)
 
-## CLUSTER 5
+## CLUSTER 6
 
 On this cluster there are several indications that these wallets are sybil.
 
@@ -426,7 +426,7 @@ He also sent the same amount at the same time to several addresses here.
 ![sonzhik](https://github.com/battletron58/fork.md/assets/170870109/1ec81cd3-dd34-4adc-a64e-0e1297ec28a6)
 
 
-## CLUSTER 6
+## CLUSTER 7
 
 ```
 0x0b0350d9f187fe370674660f19480a9c350e5e1e
@@ -469,7 +469,7 @@ we can see that it went through lineabridge and then swap via syncswap on the sa
 
 
 
-## CLUSTER 7
+## CLUSTER 8
 
 Th addresses of the cluster share the same Binance deposit address 0x663191e93b990d5c75712db699bcb8dd460f6577. 
 
@@ -510,7 +510,7 @@ it couldn't be simpler
 ![Capture d’écran 2024-05-27 à 14 23 27](https://github.com/battletron58/fork.md/assets/170870109/5e7345e8-9529-4b68-ac8b-49341b7b0b29)
 ![Capture d’écran 2024-05-27 à 14 23 21](https://github.com/battletron58/fork.md/assets/170870109/6df93835-3fb9-4ebf-9efc-de1943f9eaba)
 
-## CLUSTER 8
+## CLUSTER 9
 
 Th addresses of the cluster share the same Binance deposit address 0x2C8F2569A9e536c547e9670d16e85cf24cD556d3. 
 
@@ -558,7 +558,7 @@ The rest are linked to numerous addresses of the cluster for the last one
 ![Capture d’écran 2024-05-27 à 20 11 09](https://github.com/battletron58/fork.md/assets/170870109/5c217cb0-b36d-4026-b737-40d14ad155be)
 ![Capture d’écran 2024-05-27 à 20 11 03](https://github.com/battletron58/fork.md/assets/170870109/29dbabf7-6632-43bd-9ee0-60e952016b5a)
 
-## CLUSTER 9
+## CLUSTER 10
 
 The addresses of the cluster share the same OKX deposit address 0xCd43163B262baA8f852ff421579C822f9AD34620. 
 
@@ -674,4 +674,82 @@ You can also see that he has locked tokens on stagate arbitrum and polygon on th
 ![Capture d’écran 2024-05-27 à 22 51 22](https://github.com/battletron58/fork.md/assets/170870109/bd1021e8-81f4-4a94-9377-5e9c19889bac)
 ![Capture d’écran 2024-05-27 à 22 51 13](https://github.com/battletron58/fork.md/assets/170870109/fb1adaee-1651-4c46-89c9-1f8b27f67eeb)
 
+## CLUSTER 12
+The first 19 addresses of the cluster share the same Bybit deposit address 0x4CA9e5990f610717c3d37B6dF9120a776b5e1daC. The rest are linked to numerous addresses of the cluster, multiple times.
 
+```
+0x456bef05f697eae3dc566b4cc3b0a55cc77077ad
+0xa2ba9ad3b4b27b167f0318550072d9ae5353af21
+0x26e9e99216d21d8f9589a1cf1c6aa5ff8845467d
+0x012cd16a149f9036ca400cc35c927375e93f85d9
+0x10473bc8823cc2a748a38ce6ec6b4eac262217f2
+0x8971af1007c4053801e9c9732df393bc22bc4633
+0x3cc1bdc971c882cc14717159a947f8b9378c079e
+0x9913c66107b408fb3c59d1421e314e2eb32fa007
+0x3757dec5460646f5523e15af9201b79b8caa3e79
+0x4cadffce408e690f69a249e502af49052b8b617c
+0x4a989c189b7454f30367af66f83264be78e15947
+0x7ab45bc4b9d738c9242aaec7f4de8ff179189993
+0xacda38318c02ed55a9d2149fc4e290e65956793a
+0x955b5a8578ac223ec753c2c19ceaaec10f165bd7
+0x9a52e4505e02e740194931ffa2de77f862b01ef5
+0xb0ccb1eac89e9c73cccd028483300dccb4f8d4f6
+0x1100a9bf2242a08040219edf4c83ec539381ea72
+0x5c92e8593e55cc25aacd703e53e0259ca228ab72
+0xeb740fbdc244d170a52cf6309e250828582596aa
+//
+0xbf1d25cdb2116ff21fd76c89139bace7388ea9ab
+```
+
+
+The addresses all have the same on-chain activity. For example, their latest L0 interaction is the same, the same dapps at the same time in the same order: Stargate 2 months ago, avericks 8 months ago, Stargate 8 months ago, Stargate 10 months ago. LZD Are the same and the rest too.
+
+Détails
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The address share the same CEX deposit address, are part of a cluster with multiple links between one another, and have the same on-chain activity. This is a big scale sybil operation, probably the result of scripts.
