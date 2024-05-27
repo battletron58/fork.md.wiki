@@ -175,4 +175,66 @@ etc...
 
 
 #CLUSTER 3
-The first X addresses of the cluster share the same Binance deposit address 0x80EEd1A8AEf14e314abDC9526cc68311b1F521D3. The rest are linked to numerous addresses of the cluster, multiple times.
+The first 16 addresses of the cluster share the same Binance deposit address 0x80EEd1A8AEf14e314abDC9526cc68311b1F521D3. The rest are linked to numerous addresses of the cluster, multiple times.
+
+```
+0x151a4b4cfe8919a424571dce0e2f6dd6858a1049
+0xb032a6ae9954af7a5f9036c5e8fdfd33e27b8cc1
+0xc212688ad84288f4f6798f1d924b11c6753f1250
+0x65fc264e79884bf9de59def2d10efcc99eff4882
+0x7a0267e318c11fcecc34a64ccca36b465f921099
+0xb03fd6e2616bb257a57f2eaee598448b2db34f67
+0xc25709a2b2254981b0fc552cb72f6ff4022b430f
+0xc2d48b4b3fee9128afe9417a5bf1612e2f757fd4
+0x373af9d7d2a3b6ba66d0ef82f372c5e9534c1d48
+0x6455a81f698d1515672f37931a08658da786c573
+0x8abd2349ce907da1118fdb5d0d114fac738d603c
+0xd740d7bdf69c47efc5b99b848b4f066dcde81a56
+0x107fa3db5502226eea63fe012d17fba9738f1239
+0xc8cbf79de199d0df4ca921f8d1fbab96042e5ee4
+0x96a47d0224c3688fb8dcbe3fa0fce346ae9a49f6
+0x87bc8b252f6878d29ae5d3d0b50018ac080cb10c
+
+
+0xf67ddefd2b008e946071327ab65b820cc87048a7
+0x662916ba6f5c3ca56055de4dfa38c398fd4c1d43
+0x9bc0be9e82a1d5af7f06906468e2cbf59e0f4d22
+0xc1c132020219323777627efa95deb497bccfe42a
+0x70ef4e26257d0ee1158621411351282c6389770a
+0x8acc5123ef77f2dd128236c63e3a06ae9dbab9c2
+0x25966a229531e20761c83ccefd0a8a32f1ffe09b
+0xc48b79452f526624687d5033d7dca90914e9e25f
+0x95d7895bdf3e9f525987791d55597edac5533504
+0xc3854722d3556aefbac343306758ff90c54f2764
+0x064f8379341bd86c9aa0f542eb8ad862e414045d
+0xb4d151dc45877cb172ca30b7a26bb0f26bbd379d
+0x60f98c288b24b8a2486011677aebd397cda7b5bf
+0x70ab4200d439d11681d73f4a0dedfe976e0cff70
+0x087468131c72dfacc0c4ce820d58f090348e1e0e
+0x7c5b3b4e65c6cccc77bf557d4b9b4df74678c133
+0x7b79dfd199950e337c308a11e66fd3896bb9c700
+0xd51efc3cc62ae48132c8688a7afc94a7d460d690
+0x6939b65696f4ef8d5e2b92d3d6447b95f0155058
+```
+We can see that all these wallets used stargate on the arbitrum blockchain within 2 days of each other.
+
+What's more, we can see that all the wallets have exactly the same patern, more or less 2.5/3 bnb received per wallet, using paraswap for swap (probably to farm the airdrop of the time) then sending bnb back to another wallet and all this on the same date.
+
+You can rewrite  all his wallets like that, because he linked them all in the end. 
+
+
+![Capture d’écran 2024-05-27 à 02 38 41](https://github.com/battletron58/fork.md/assets/170870109/b759edc9-3d3d-4e5b-8f9d-30c161297253)
+
+![Capture d’écran 2024-05-27 à 02 37 18](https://github.com/battletron58/fork.md/assets/170870109/5aaa7c61-307a-446b-b3fa-c6e72e50d1af)
+![Capture d’écran 2024-05-27 à 02 37 12](https://github.com/battletron58/fork.md/assets/170870109/30627b43-0944-4406-8988-b2a59a64b7a0)
+![Capture d’écran 2024-05-27 à 02 37 07](https://github.com/battletron58/fork.md/assets/170870109/3072ab09-a416-4a71-bd46-585719b4ff7a)
+![Capture d’écran 2024-05-27 à 02 37 00](https://github.com/battletron58/fork.md/assets/170870109/0f914dbd-2d74-4188-86e1-4cbfb433eccf)
+![Capture d’écran 2024-05-27 à 02 35 07](https://github.com/battletron58/fork.md/assets/170870109/231aaa9e-43d8-4c2f-9585-9cd5e1e7e9b3)
+![Capture d’écran 2024-05-27 à 02 35 01](https://github.com/battletron58/fork.md/assets/170870109/672b9516-c483-4d5c-9063-8e8712812fd3)
+![Capture d’écran 2024-05-27 à 02 34 54](https://github.com/battletron58/fork.md/assets/170870109/b87a588c-5a98-4585-a7cb-46f1fad87f92)
+![Capture d’écran 2024-05-27 à 02 34 44](https://github.com/battletron58/fork.md/assets/170870109/accf7a93-69af-480a-a5a0-1e86842ef987)
+![Capture d’écran 2024-05-27 à 02 34 37](https://github.com/battletron58/fork.md/assets/170870109/263ef994-3580-455b-816a-9ec702e66764)
+![Capture d’écran 2024-05-27 à 02 34 27](https://github.com/battletron58/fork.md/assets/170870109/83b7b2b4-1256-4ac1-88a4-14628fbda656)
+![Capture d’écran 2024-05-27 à 02 34 16](https://github.com/battletron58/fork.md/assets/170870109/db8265b9-fb22-4246-9c42-bdf59619dd80)
+
+
