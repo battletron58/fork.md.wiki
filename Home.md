@@ -37,6 +37,69 @@ This following section is an rotation of the list of the addresses of the cluste
 
 
 
+## CLUSTER 0
+
+The addresses of the cluster share the same OKX deposit address 0x3422F9A4Dd4B8801067CF5ca698EFc2db91A02d1
+
+![Capture d’écran 2024-05-27 à 22 12 39](https://github.com/battletron58/fork.md/assets/170870109/3438713a-37e5-474c-b7e7-814bc7f6fa4b)
+
+
+```
+0x6fec6680bfe276bc7fd975e74b70754b052ea227
+0xb93275c67bf7dbf8441d5e6e80c9a63eeced2aab
+0xafb8ee503bd4985615beef398db46a4be790652d
+0x9ddb8c06f33abd385352a0e03a54c69f2e7ea03b
+0x904916da7854ce28246fefe64c4de1556bfce21d
+0x193a34cda33026abc493519ab20be897260a7c7a
+0x027dc40673e6a7432dc4045b7a1b281a08e514e7
+0x15f5a490e9838ea54f8253d280fe9b5ad8f71b06
+0x9b59f72b01570b7c81734df11d991ca599141b36
+0x8b34430f0972a35d6ff59a5b75a130e1885ddba0
+0x293c6ecc0158a070a82f69944a0b001fc83b3de8
+0xb43e2919b5885768349aebfbd91530a29e0aab50
+0xb979caae8dddd39ff3105ff5f28d23eb001e1734
+0x46bca4fe837f7ad31ac5c50c828959f45dd27f56
+0xbfba653e0fbe29b172004aa1340bbcb82d65aa77
+0x78994d904cfdccb9ac83fde576c194c1bb248717
+0xa3abd675e8faf18e4b127936e998ff20bc230aeb
+0x767a9e751cc4163fa6ddec5904bdc50c225672ab
+0x77a5b49e0b68a238aceda24e8d430bc09deeb09b
+0x7113113155fe78af48b987dcf852e87980bee24a
+0xdcee588f334cc0c8b9aeec3491d5a9b43ed14dc1
+0xbc37b70b462bf542036b7ec872baa72349027607
+0x0bcc4f50ab9948364d2b160e2448c73dff36dd27
+0x289783c43669a36e7554950bfc6d89c6b49ab435
+0x3c83596a2c5257d86bf3ce9744e1c256eaf58bd4
+0xc150c57da8092b7e5b9aeb9ed4602673b8a92cc0
+0x2952f470c64ea3d128deb3e485a73d16991c1997
+0xe3d0f84b06e96f0a0c8838f118dd323dd7e2bf42
+0xa261a0fd1243abf96e2dae5393e972d70387d205
+0x88c8e3f52eae00b75c59a129f4ba3252836ae3fd
+0x22a7e956585c053490c101be210ac7abdf72ddca
+0x2f9a32a70fefdd00d1db072e3d5159636eb51fab
+0x19009cffbfd606ff589a5883711951e7266a2d9a
+0xe432a17884edabdf2334bf444c447a1165a72fb2
+0x967c335b4892cd0291d4175990da8252c3a01a9e
+0xa98d63a69818be52522cad16d27f25f512daa847
+```
+
+We can see that the person has exactly the same TX whether it is on stargate, zk sync, Base, arbitrum on the same dates to a day. 
+
+![Capture d’écran 2024-05-27 à 22 15 33](https://github.com/battletron58/fork.md/assets/170870109/dc52cae0-eecf-43d9-8473-37da6934ab23)
+![Capture d’écran 2024-05-27 à 22 15 24](https://github.com/battletron58/fork.md/assets/170870109/3fb2fb66-bbf1-469f-8b36-c5919fcbfe6e)
+![Capture d’écran 2024-05-27 à 22 15 10](https://github.com/battletron58/fork.md/assets/170870109/6f3c0cc3-31bf-496f-99cc-77337a3bb6a6)
+![Capture d’écran 2024-05-27 à 22 15 00](https://github.com/battletron58/fork.md/assets/170870109/8d97f9a9-8a54-4067-946c-3eb4b313ae65)
+![Capture d’écran 2024-05-27 à 22 14 50](https://github.com/battletron58/fork.md/assets/170870109/088f3209-0718-4005-be6b-12d5f5959428)
+![Capture d’écran 2024-05-27 à 22 14 43](https://github.com/battletron58/fork.md/assets/170870109/89eeccb6-007e-47ca-a021-37f63bda45bd)
+![Capture d’écran 2024-05-27 à 22 14 37](https://github.com/battletron58/fork.md/assets/170870109/ba99d174-e8eb-48bc-9565-95109b440b88)
+![Capture d’écran 2024-05-27 à 22 14 28](https://github.com/battletron58/fork.md/assets/170870109/9fea7dfb-8987-45a5-b55e-8386ac4499cb)
+![Capture d’écran 2024-05-27 à 22 14 20](https://github.com/battletron58/fork.md/assets/170870109/817331a3-ca24-48d4-8fce-fb87ef61784a)
+![Capture d’écran 2024-05-27 à 22 14 09](https://github.com/battletron58/fork.md/assets/170870109/b176ac06-a3c1-4065-b99b-4cab2f5ecaec)
+![Capture d’écran 2024-05-27 à 22 14 04](https://github.com/battletron58/fork.md/assets/170870109/2e5d88c8-64d9-49d4-add6-75dd01a62d95)
+![Capture d’écran 2024-05-27 à 22 13 59](https://github.com/battletron58/fork.md/assets/170870109/e0532ec9-5591-40ed-bc16-7c50544dae74)
+![Capture d’écran 2024-05-27 à 22 13 48](https://github.com/battletron58/fork.md/assets/170870109/5fe63a90-e945-46c4-8ca6-32028524773a)
+
+
 
 
 
@@ -552,68 +615,5 @@ The rest are linked to numerous addresses of the cluster for the last one
 ![Capture d’écran 2024-05-27 à 21 03 30](https://github.com/battletron58/fork.md/assets/170870109/d170a741-e535-448a-ae3f-9a0ab2faac5f)
 ![Capture d’écran 2024-05-27 à 21 03 26](https://github.com/battletron58/fork.md/assets/170870109/351d496d-8e6d-4da6-8f1e-879e2921c018)
 ![Capture d’écran 2024-05-27 à 21 03 22](https://github.com/battletron58/fork.md/assets/170870109/aad54949-ec11-4c22-aede-c4a6a4099ec8)
-
-
-## CLUSTER 10
-
-The addresses of the cluster share the same OKX deposit address 0x3422F9A4Dd4B8801067CF5ca698EFc2db91A02d1
-
-![Capture d’écran 2024-05-27 à 22 12 39](https://github.com/battletron58/fork.md/assets/170870109/3438713a-37e5-474c-b7e7-814bc7f6fa4b)
-
-
-```
-0x6fec6680bfe276bc7fd975e74b70754b052ea227
-0xb93275c67bf7dbf8441d5e6e80c9a63eeced2aab
-0xafb8ee503bd4985615beef398db46a4be790652d
-0x9ddb8c06f33abd385352a0e03a54c69f2e7ea03b
-0x904916da7854ce28246fefe64c4de1556bfce21d
-0x193a34cda33026abc493519ab20be897260a7c7a
-0x027dc40673e6a7432dc4045b7a1b281a08e514e7
-0x15f5a490e9838ea54f8253d280fe9b5ad8f71b06
-0x9b59f72b01570b7c81734df11d991ca599141b36
-0x8b34430f0972a35d6ff59a5b75a130e1885ddba0
-0x293c6ecc0158a070a82f69944a0b001fc83b3de8
-0xb43e2919b5885768349aebfbd91530a29e0aab50
-0xb979caae8dddd39ff3105ff5f28d23eb001e1734
-0x46bca4fe837f7ad31ac5c50c828959f45dd27f56
-0xbfba653e0fbe29b172004aa1340bbcb82d65aa77
-0x78994d904cfdccb9ac83fde576c194c1bb248717
-0xa3abd675e8faf18e4b127936e998ff20bc230aeb
-0x767a9e751cc4163fa6ddec5904bdc50c225672ab
-0x77a5b49e0b68a238aceda24e8d430bc09deeb09b
-0x7113113155fe78af48b987dcf852e87980bee24a
-0xdcee588f334cc0c8b9aeec3491d5a9b43ed14dc1
-0xbc37b70b462bf542036b7ec872baa72349027607
-0x0bcc4f50ab9948364d2b160e2448c73dff36dd27
-0x289783c43669a36e7554950bfc6d89c6b49ab435
-0x3c83596a2c5257d86bf3ce9744e1c256eaf58bd4
-0xc150c57da8092b7e5b9aeb9ed4602673b8a92cc0
-0x2952f470c64ea3d128deb3e485a73d16991c1997
-0xe3d0f84b06e96f0a0c8838f118dd323dd7e2bf42
-0xa261a0fd1243abf96e2dae5393e972d70387d205
-0x88c8e3f52eae00b75c59a129f4ba3252836ae3fd
-0x22a7e956585c053490c101be210ac7abdf72ddca
-0x2f9a32a70fefdd00d1db072e3d5159636eb51fab
-0x19009cffbfd606ff589a5883711951e7266a2d9a
-0xe432a17884edabdf2334bf444c447a1165a72fb2
-0x967c335b4892cd0291d4175990da8252c3a01a9e
-0xa98d63a69818be52522cad16d27f25f512daa847
-```
-
-We can see that the person has exactly the same TX whether it is on stargate, zk sync, Base, arbitrum on the same dates to a day. 
-
-![Capture d’écran 2024-05-27 à 22 15 33](https://github.com/battletron58/fork.md/assets/170870109/dc52cae0-eecf-43d9-8473-37da6934ab23)
-![Capture d’écran 2024-05-27 à 22 15 24](https://github.com/battletron58/fork.md/assets/170870109/3fb2fb66-bbf1-469f-8b36-c5919fcbfe6e)
-![Capture d’écran 2024-05-27 à 22 15 10](https://github.com/battletron58/fork.md/assets/170870109/6f3c0cc3-31bf-496f-99cc-77337a3bb6a6)
-![Capture d’écran 2024-05-27 à 22 15 00](https://github.com/battletron58/fork.md/assets/170870109/8d97f9a9-8a54-4067-946c-3eb4b313ae65)
-![Capture d’écran 2024-05-27 à 22 14 50](https://github.com/battletron58/fork.md/assets/170870109/088f3209-0718-4005-be6b-12d5f5959428)
-![Capture d’écran 2024-05-27 à 22 14 43](https://github.com/battletron58/fork.md/assets/170870109/89eeccb6-007e-47ca-a021-37f63bda45bd)
-![Capture d’écran 2024-05-27 à 22 14 37](https://github.com/battletron58/fork.md/assets/170870109/ba99d174-e8eb-48bc-9565-95109b440b88)
-![Capture d’écran 2024-05-27 à 22 14 28](https://github.com/battletron58/fork.md/assets/170870109/9fea7dfb-8987-45a5-b55e-8386ac4499cb)
-![Capture d’écran 2024-05-27 à 22 14 20](https://github.com/battletron58/fork.md/assets/170870109/817331a3-ca24-48d4-8fce-fb87ef61784a)
-![Capture d’écran 2024-05-27 à 22 14 09](https://github.com/battletron58/fork.md/assets/170870109/b176ac06-a3c1-4065-b99b-4cab2f5ecaec)
-![Capture d’écran 2024-05-27 à 22 14 04](https://github.com/battletron58/fork.md/assets/170870109/2e5d88c8-64d9-49d4-add6-75dd01a62d95)
-![Capture d’écran 2024-05-27 à 22 13 59](https://github.com/battletron58/fork.md/assets/170870109/e0532ec9-5591-40ed-bc16-7c50544dae74)
-![Capture d’écran 2024-05-27 à 22 13 48](https://github.com/battletron58/fork.md/assets/170870109/5fe63a90-e945-46c4-8ca6-32028524773a)
 
 
