@@ -298,3 +298,69 @@ each time, on all addresses, he performed all his transactions within the same t
 ![Capture d’écran 2024-05-27 à 03 33 27](https://github.com/battletron58/fork.md/assets/170870109/1dc90c57-f896-4a3e-b01c-a3a9e49a4672)
 ![Capture d’écran 2024-05-27 à 03 33 18](https://github.com/battletron58/fork.md/assets/170870109/d71264e6-68f8-4dfe-9b04-50164b50a924)
 
+## CLUSTER 5
+
+On this cluster there are several indications that these wallets are sybil.
+
+by opening arkham we can already see that there are no doubts, but let's go further. 
+
+
+The addresses of the cluster share the same address 0x3Da61E0091023AEF38a2232BaeF1DCC1074d0D52. The rest are linked to numerous addresses of the cluster, multiple times.
+
+![Capture d’écran 2024-05-27 à 10 55 33](https://github.com/battletron58/fork.md/assets/170870109/33bef6a5-1e96-4262-bb20-bd8097ec402a)
+
+
+
+```
+0x5d72f0094c7a83726a74c715ccec6197a7256288  
+0xabe67cdb514ff5e6faae385e2847907b571d2f9c    
+0xf2eb85628009f20ddd1bbda5e0620fe0c952673a   
+0xfec0be79352d10e9e475736465ea6309911310c5    
+0x8df2b094e87e5ef7ed57182855f49f2900ab57df   
+0xcdadfe00114fdfb895df3aa24b9fb1f1700cce42   
+0x9f3373cd7f1abdb0da5ca4c0c0f18d411b0560b3   
+0xd3475e2680dbf9dc05156972861c7313296ce715   
+0x8fc6873649ad7ae6fba6a0fd8e1a02127756cc18   
+0xda0c29fffc8837193fe340e2947115ef53dea38d    
+0x5587786274a0650df6d31155efba5bc928ea1fb7    
+0x948b3c6c7cd182f9d0ac690e24118a4771168fd6   
+0xb271b3975773672ddd320098463dff814450f4de   
+0x4e616186c4799e2fc3004f2b3aad61e82b88cf3c   
+0xd00fe6764948f3a872ed6fad71473c391b9968c5 
+0xb30d2d121962e2fcce41ce35637e2f1940170781    
+0xd4a7018520636867354bde8fae32d49cf3908b74 
+0x79ccf393b58160709cc39eb711bb4a5c6ed0dd4d   
+0xc005697b02700750624f291ce48b93bb56faf80a    
+0x548c40fc9696f833fee1eb4e3db202047a537449 
+0x7bc08e9858bb64ca306405abacbe2eeebe7c29c7  
+0xfaad2bfc5afad1a4dfd71fad1ac346159d0fac8e 
+0x5be4aa36716374aee564d08011c6a8402a450a24  
+0x123366420a31c1ee398f00c7b0ba7cb2a353cbca 
+```
+We can see that he locked on stargate via the BSC at exactly the same date for these addresses, some examples if below
+![Capture d’écran 2024-05-27 à 12 03 02](https://github.com/battletron58/fork.md/assets/170870109/391078c5-c8d7-4266-8264-3d4c7192f3e2)
+![Capture d’écran 2024-05-27 à 12 03 02](https://github.com/battletron58/fork.md/assets/170870109/391078c5-c8d7-4266-8264-3d4c7192f3e2)
+![Capture d’écran 2024-05-27 à 12 02 43](https://github.com/battletron58/fork.md/assets/170870109/536841fe-ef8d-40fb-9706-e1940d4c5a8d)
+![Capture d’écran 2024-05-27 à 12 02 43](https://github.com/battletron58/fork.md/assets/170870109/536841fe-ef8d-40fb-9706-e1940d4c5a8d)
+![Capture d’écran 2024-05-27 à 12 01 56](https://github.com/battletron58/fork.md/assets/170870109/659f6e2b-fe7d-4656-a699-200b58e96546)
+![Capture d’écran 2024-05-27 à 12 01 56](https://github.com/battletron58/fork.md/assets/170870109/659f6e2b-fe7d-4656-a699-200b58e96546)
+![Capture d’écran 2024-05-27 à 12 01 50](https://github.com/battletron58/fork.md/assets/170870109/7a665d9f-9140-4580-b153-286b0cc4ac1f)
+![Capture d’écran 2024-05-27 à 12 01 50](https://github.com/battletron58/fork.md/assets/170870109/7a665d9f-9140-4580-b153-286b0cc4ac1f)
+![Capture d’écran 2024-05-27 à 12 01 45](https://github.com/battletron58/fork.md/assets/170870109/ec6fb3eb-c16c-4c97-b001-7e4f056da2d7)
+![Capture d’écran 2024-05-27 à 12 01 45](https://github.com/battletron58/fork.md/assets/170870109/ec6fb3eb-c16c-4c97-b001-7e4f056da2d7)
+![Capture d’écran 2024-05-27 à 12 01 13](https://github.com/battletron58/fork.md/assets/170870109/0c99114c-d18d-48d8-a135-2298c828c33f)
+![Capture d’écran 2024-05-27 à 12 01 13](https://github.com/battletron58/fork.md/assets/170870109/0c99114c-d18d-48d8-a135-2298c828c33f)
+![Capture d’écran 2024-05-27 à 12 00 49](https://github.com/battletron58/fork.md/assets/170870109/8813605e-0fc7-4161-bb38-54555be78aed)
+![Capture d’écran 2024-05-27 à 12 00 49](https://github.com/battletron58/fork.md/assets/170870109/8813605e-0fc7-4161-bb38-54555be78aed)
+![Capture d’écran 2024-05-27 à 12 00 43](https://github.com/battletron58/fork.md/assets/170870109/b933c543-f58d-42e4-9e4d-ba1fb27f2655)
+![Capture d’écran 2024-05-27 à 12 00 43](https://github.com/battletron58/fork.md/assets/170870109/b933c543-f58d-42e4-9e4d-ba1fb27f2655)
+![Capture d’écran 2024-05-27 à 12 00 37](https://github.com/battletron58/fork.md/assets/170870109/23bc3850-af75-4ffd-9d72-755dd8c7ddf5)
+![Capture d’écran 2024-05-27 à 12 00 37](https://github.com/battletron58/fork.md/assets/170870109/23bc3850-af75-4ffd-9d72-755dd8c7ddf5)
+
+He also sent the same amount at the same time to several addresses here. 
+
+![sonzhik](https://github.com/battletron58/fork.md/assets/170870109/1ec81cd3-dd34-4adc-a64e-0e1297ec28a6)
+![sonzhik](https://github.com/battletron58/fork.md/assets/170870109/1ec81cd3-dd34-4adc-a64e-0e1297ec28a6)
+
+
+
