@@ -288,8 +288,9 @@ What's more, we can see that all the wallets have exactly the same patern, more 
 
 You can rewrite  all his wallets like that, because he linked them all in the end. 
 
+![Capture d’écran 2024-05-27 à 23 06 38](https://github.com/battletron58/fork.md/assets/170870109/59252c45-4535-4ac2-a3bd-0143a77eeaaa)
 
-![Capture d’écran 2024-05-27 à 02 38 41](https://github.com/battletron58/fork.md/assets/170870109/b759edc9-3d3d-4e5b-8f9d-30c161297253)
+
 
 ![Capture d’écran 2024-05-27 à 02 37 18](https://github.com/battletron58/fork.md/assets/170870109/5aaa7c61-307a-446b-b3fa-c6e72e50d1af)
 ![Capture d’écran 2024-05-27 à 02 37 12](https://github.com/battletron58/fork.md/assets/170870109/30627b43-0944-4406-8988-b2a59a64b7a0)
