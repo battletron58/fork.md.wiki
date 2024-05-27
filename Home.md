@@ -497,7 +497,7 @@ The rest are linked to numerous addresses of the cluster for the last one
 
 ## CLUSTER 9
 
-Th addresses of the cluster share the same OKX deposit address 0xCd43163B262baA8f852ff421579C822f9AD34620. 
+The addresses of the cluster share the same OKX deposit address 0xCd43163B262baA8f852ff421579C822f9AD34620. 
 
 The rest are linked to numerous addresses of the cluster for the last one 
 
