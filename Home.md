@@ -617,3 +617,61 @@ The rest are linked to numerous addresses of the cluster for the last one
 ![Capture d’écran 2024-05-27 à 21 03 22](https://github.com/battletron58/fork.md/assets/170870109/aad54949-ec11-4c22-aede-c4a6a4099ec8)
 
 
+
+## CLUSTER 11
+
+The addresses of the cluster share the same Binance deposit address 0x8F7c216502F43F7fC3E74fA9775FA14Ee2f40EA0. 
+
+and also the address 0xb5a03c23869d658bf3aea5e4e07b7f89110f6a2c
+![Capture d’écran 2024-05-27 à 22 50 21](https://github.com/battletron58/fork.md/assets/170870109/d610607d-f987-458f-ae9b-f76300e5ec5c)
+
+
+```
+0xae9333d440cc92fe3cf5b22155a3a8d333555c72
+0xadb4ada7b8e494d4fa2752486225b3ff38e98342
+0x0871dcb6f74fee294c6133285c628f6da45d8308
+0xf032d5dde0ebcb0bd3ffc5d05d2b6c72317e36e5
+0x23dd020d94c948ec69b79b25cef640c0c5d1f2ac
+0xbcd63436486c39fd2a3f8719ef8080ef0e56797b
+0xe899396e8bb79a896ef786ac0a672c7319b03e5c
+0xe8414dbefff2a2464e9f93e371177631593e3878
+0x31a2db6c2aac6fc281e3d3895e3f90d937be64dc
+0x77594e49ee6136bfc25cc0172c883689a7c55619
+0xf25a72bd34523614bee9e218b6ac269b393879ea
+0x3d174af165a43fa57280498a2c426a114798b1ab
+0x9ed0eb06580376415ebd93debf56560f22dacbd4
+0xb5a03c23869d658bf3aea5e4e07b7f89110f6a2c
+0x6cd15f1a499d6b7354d36de861aef52524c395b7
+0x4c57f3119a256e749e07efe1d0660d1a735224a6
+0x854c8c8f3733ea284a8a21bb8835261ed840442f
+0x84ee40d7af7bc6d0acf6ef83c84effb85d0cc8eb
+0x002d44aa03a5d9681510b10bedec74427f8f85d6
+0xda30c99c0522fd1b6070b8f6898b8f449463ae9c
+```
+
+it has exactly the same patern everywhere at the same date when you look at layerzeroscan.
+
+You can also see that he has locked tokens on stagate arbitrum and polygon on the same date once again.
+
+
+![Capture d’écran 2024-05-27 à 22 54 52](https://github.com/battletron58/fork.md/assets/170870109/b354c72d-d665-478d-9b99-d5bc16ea0bdc)
+![Capture d’écran 2024-05-27 à 22 54 46](https://github.com/battletron58/fork.md/assets/170870109/6c78fb3e-9ed5-459f-8912-5c7d26d258fa)
+![Capture d’écran 2024-05-27 à 22 54 39](https://github.com/battletron58/fork.md/assets/170870109/869436f9-147d-4c5b-a49d-2024d3aa9c20)
+![Capture d’écran 2024-05-27 à 22 54 34](https://github.com/battletron58/fork.md/assets/170870109/12397a1f-be15-439f-b52d-729c847ff143)
+![Capture d’écran 2024-05-27 à 22 54 29](https://github.com/battletron58/fork.md/assets/170870109/2e3e8d74-7412-4852-98be-3dd4746d7c7b)
+![Capture d’écran 2024-05-27 à 22 54 24](https://github.com/battletron58/fork.md/assets/170870109/f2c6cff3-3e22-4a94-a42a-1635a4913da0)
+![Capture d’écran 2024-05-27 à 22 54 19](https://github.com/battletron58/fork.md/assets/170870109/046331ee-c857-4744-aa35-32e6e0aa21d0)
+![Capture d’écran 2024-05-27 à 22 54 12](https://github.com/battletron58/fork.md/assets/170870109/9e72dcc5-2093-4c81-bc06-e4553dff4a55)
+![Capture d’écran 2024-05-27 à 22 52 26](https://github.com/battletron58/fork.md/assets/170870109/a4e2895a-316c-4891-aed6-111e74fa6c8d)
+![Capture d’écran 2024-05-27 à 22 52 21](https://github.com/battletron58/fork.md/assets/170870109/eb674b5f-b0fb-4e87-be57-7e2107479842)
+![Capture d’écran 2024-05-27 à 22 52 16](https://github.com/battletron58/fork.md/assets/170870109/1ee6fd6b-03cc-407a-8c36-82192a350e69)
+![Capture d’écran 2024-05-27 à 22 52 10](https://github.com/battletron58/fork.md/assets/170870109/47562006-86cf-475a-98ef-1ef9b7b13d86)
+![Capture d’écran 2024-05-27 à 22 52 05](https://github.com/battletron58/fork.md/assets/170870109/19ee92b5-599b-49dd-8269-84aa5512b6a6)
+![Capture d’écran 2024-05-27 à 22 51 58](https://github.com/battletron58/fork.md/assets/170870109/ada25fb3-4af1-47dd-8265-fcf46cfc36cb)
+![Capture d’écran 2024-05-27 à 22 51 41](https://github.com/battletron58/fork.md/assets/170870109/2dd6cb39-27ef-4adf-8f9b-678e2a303b3b)
+![Capture d’écran 2024-05-27 à 22 51 33](https://github.com/battletron58/fork.md/assets/170870109/465b4a5f-2a4c-4d4a-9b53-93a4a20a43d4)
+![Capture d’écran 2024-05-27 à 22 51 27](https://github.com/battletron58/fork.md/assets/170870109/b6b2e935-e58a-47fb-ae05-c6e51a6816e6)
+![Capture d’écran 2024-05-27 à 22 51 22](https://github.com/battletron58/fork.md/assets/170870109/bd1021e8-81f4-4a94-9377-5e9c19889bac)
+![Capture d’écran 2024-05-27 à 22 51 13](https://github.com/battletron58/fork.md/assets/170870109/fb1adaee-1651-4c46-89c9-1f8b27f67eeb)
+
+
