@@ -239,7 +239,7 @@ You can rewrite  all his wallets like that, because he linked them all in the en
 
 # CLUSTER 4
 
-The first 16 addresses of the cluster share the same deposit address 0x80EEd1A8AEf14e314abDC9526cc68311b1F521D3. The rest are linked to numerous addresses of the cluster, multiple times.
+
 
 ```
 0x8dcea5acb52e0399c32d76da9ed044214c3d0058
@@ -263,6 +263,7 @@ The first 16 addresses of the cluster share the same deposit address 0x80EEd1A8A
 0x6afb8f3dc95ded90fbc8366c0291198056f8b7c9
 0x4888c5ed91289e099059570154e322da1516d06f
 0x56876c52e83b36800d6d508e2edbb6a54195dcca
+
 0x92059ae1034ab2be7d213663b5fcb987e138c11f
 0xfafb9e03fd91d7d05e1867beb08a443f3daf136e
 0x9260feb5c7c30d087fb5e2d61d49b679ad8232fb
@@ -274,3 +275,26 @@ The first 16 addresses of the cluster share the same deposit address 0x80EEd1A8A
 0xd9975d1307416578179fbb518ac9f433bdd9384f
 0x4b77bc486a7f7a3bbaf1529206ed52174d013ba6
 ```
+![Capture d’écran 2024-05-27 à 03 43 01](https://github.com/battletron58/fork.md/assets/170870109/84a5b50a-dea4-440d-a067-8d0e3f6da3bd)
+
+
+uses the same patern, you can see that it uses linea, Base, zksync and polygonzkevm 
+each time, on all addresses, he performed all his transactions within the same timeframe, 2/3 days.
+
+2-3 days to make all his wallets on base, the same on zksync etc. The coincidence is far too great, especially on 4 blockchains.
+
+![Capture d’écran 2024-05-27 à 03 35 53](https://github.com/battletron58/fork.md/assets/170870109/24c142b2-62ad-4a5c-b7a5-844bf23504d5)
+![Capture d’écran 2024-05-27 à 03 35 39](https://github.com/battletron58/fork.md/assets/170870109/94c36119-0e09-44b9-b46a-c7f844133b32)
+![Capture d’écran 2024-05-27 à 03 35 26](https://github.com/battletron58/fork.md/assets/170870109/a56e91e1-2ca2-42a9-abff-ba147e5b05c7)
+![Capture d’écran 2024-05-27 à 03 35 20](https://github.com/battletron58/fork.md/assets/170870109/c79bb572-da9e-4602-9cfd-d9e59ae91009)
+![Capture d’écran 2024-05-27 à 03 35 09](https://github.com/battletron58/fork.md/assets/170870109/77fbc042-6147-426a-8213-e565409e58d7)
+![Capture d’écran 2024-05-27 à 03 34 15](https://github.com/battletron58/fork.md/assets/170870109/eb20da09-d7f0-4d34-99c1-49a38065dbec)
+![Capture d’écran 2024-05-27 à 03 34 10](https://github.com/battletron58/fork.md/assets/170870109/b5c19d0d-39d2-4ccc-babe-038d567ff99e)
+![Capture d’écran 2024-05-27 à 03 34 02](https://github.com/battletron58/fork.md/assets/170870109/f42a5236-e29b-43ec-a2c2-7e504cb2243a)
+![Capture d’écran 2024-05-27 à 03 33 57](https://github.com/battletron58/fork.md/assets/170870109/ca6a5548-9d6c-44d5-848f-2173f06b325d)
+![Capture d’écran 2024-05-27 à 03 33 47](https://github.com/battletron58/fork.md/assets/170870109/2954db40-35a8-44b3-8e7e-435f49defe9d)
+![Capture d’écran 2024-05-27 à 03 33 43](https://github.com/battletron58/fork.md/assets/170870109/eb9ee0a8-e422-4f49-97c2-95bbd254b78b)
+![Capture d’écran 2024-05-27 à 03 33 34](https://github.com/battletron58/fork.md/assets/170870109/9c3ad74c-da7d-4442-94d6-c63af966f5be)
+![Capture d’écran 2024-05-27 à 03 33 27](https://github.com/battletron58/fork.md/assets/170870109/1dc90c57-f896-4a3e-b01c-a3a9e49a4672)
+![Capture d’écran 2024-05-27 à 03 33 18](https://github.com/battletron58/fork.md/assets/170870109/d71264e6-68f8-4dfe-9b04-50164b50a924)
+
