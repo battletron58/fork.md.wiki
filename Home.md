@@ -239,6 +239,9 @@ etc...
 
 #CLUSTER 4
 
+The first 16 addresses of the cluster share the same Binance deposit address 0x80EEd1A8AEf14e314abDC9526cc68311b1F521D3. The rest are linked to numerous addresses of the cluster, multiple times.
+
+
 
 ```
 0x151a4b4cfe8919a424571dce0e2f6dd6858a1049
