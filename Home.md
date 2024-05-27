@@ -363,4 +363,50 @@ He also sent the same amount at the same time to several addresses here.
 ![sonzhik](https://github.com/battletron58/fork.md/assets/170870109/1ec81cd3-dd34-4adc-a64e-0e1297ec28a6)
 
 
+## CLUSTER 6
 
+```
+0x0b0350d9f187fe370674660f19480a9c350e5e1e
+0xef141c35d05188abfd3e72e5972ad23c17f3d962
+0xc405b9c87f7f3747b39b817681f8443c295011cd
+0xef7c162363f0f411effa793f8ce1b8c7438b8f8f
+0xd01eba503229062f22f5671533f9e01537c74cc2
+0x2eb6412c6751bc76dac5a7333cc1876d3de4f63d
+0x24c275c4b6303b2dccb2fe5800c9b3c4fe1ac8c6
+0xfa87d56c8e035caf5254ffe2b190ef3838690190
+0x01b74306f8a4dc526a41dc55dfb1838a18d0b829
+0x33df5648ff93165571d4f497554c3100b68a4464
+0x8cdd7200b81007a88c3b720a466cd5b5180eae32
+0x0d713536a9bd726cc96d2c7f5a45bf12821d6d63
+0xbd9da9e9927e1cfa8a55a34119ec3cb0232d9cb7
+0x4fb60362c179b9c9758eec8759f2428acf968826
+0xe81fb81a8332a52991a643a8d390bada466fbe7f
+0x9dbddebb2bb9cbff62a5b8865d2b0b6b4706e808
+0x0c474fc85f242fe10d2882d7dc6eb4761f205089
+0x1d0202c6986c9ffd18398bfd10b7da6cc95a98e0
+0x42c6c819b640a61fb6b125130bda86346ee0fe0e
+0xe233c52b0486601d11a1af0e07629fd877a8912b
+```
+
+we can see that it went through lineabridge and then swap via syncswap on the same date just 2 days before and, above all, always the same amount and the same method. 
+
+![Capture d’écran 2024-05-27 à 13 11 43](https://github.com/battletron58/fork.md/assets/170870109/ca6a16d6-9f59-489a-a11d-44249b796725)
+![Capture d’écran 2024-05-27 à 13 11 31](https://github.com/battletron58/fork.md/assets/170870109/fc6064f9-95e7-48cb-a60b-323083aaa1a0)
+![Capture d’écran 2024-05-27 à 13 11 00](https://github.com/battletron58/fork.md/assets/170870109/b4a5d614-d7d9-4db0-a240-d15fe7d33224)
+![Capture d’écran 2024-05-27 à 13 10 43](https://github.com/battletron58/fork.md/assets/170870109/9e5acf86-72dd-4c6b-976f-e6ee02557698)
+![Capture d’écran 2024-05-27 à 13 10 36](https://github.com/battletron58/fork.md/assets/170870109/26b55059-9d64-478a-b1a2-651f53d251d8)
+![Capture d’écran 2024-05-27 à 13 10 20](https://github.com/battletron58/fork.md/assets/170870109/0f88ffd5-f505-4d08-81af-993b92b1867f)
+![Capture d’écran 2024-05-27 à 13 10 10](https://github.com/battletron58/fork.md/assets/170870109/2a8183d1-f2c4-4e8c-8289-f6400bd3bf9d)
+![Capture d’écran 2024-05-27 à 13 10 06](https://github.com/battletron58/fork.md/assets/170870109/9957a91e-3f75-4318-a89c-e21a4d95c71a)
+![Capture d’écran 2024-05-27 à 13 09 59](https://github.com/battletron58/fork.md/assets/170870109/2fc35ba1-c61d-4c7b-b334-deca92bfb315)
+![Capture d’écran 2024-05-27 à 13 09 55](https://github.com/battletron58/fork.md/assets/170870109/91922107-0357-49eb-980a-3bddbb16ff53)
+![Capture d’écran 2024-05-27 à 13 09 47](https://github.com/battletron58/fork.md/assets/170870109/fa0ba22f-236a-4110-9f54-84ab52cb4156)
+
+![Uploading Capture d’écran 2024-05-27 à 13.12.49.png…]()
+
+
+## CLUSTER 7
+
+```
+
+```
