@@ -408,6 +408,43 @@ we can see that it went through lineabridge and then swap via syncswap on the sa
 
 ## CLUSTER 7
 
-```
+Th addresses of the cluster share the same Binance deposit address 0x663191e93b990d5c75712db699bcb8dd460f6577. 
+
+it couldn't be simpler 
+
+![Capture d’écran 2024-05-27 à 14 25 09](https://github.com/battletron58/fork.md/assets/170870109/2e39dd0c-5134-482b-a76c-f96457adee43)
+
 
 ```
+0x54f916ec8152801d097a5c8875b3ec4d2f984606
+0x0dad4deee995fd809bbb41917b4d15c5d93f2ede
+0xb9c9340eb101a65ff4b2692694b644a0bcbf5d80
+0x4c051ea0624f8501f5ab15be943f9e2415075a90
+0xa9a5d57b894bfe7a9c1d52cb5a62fd184e1940cf
+0x2fbbf91175b582cfbb86f501d7e97b0bf5ba6c23
+0xed18a401308a395eea6460027679c50137963bcb
+0x9d6fad396a90db94f464d15a4c74434f77d98493
+0x3bade0b6b2c99507ad8b9b011f1a9bdb2e0225d1
+0x3c8e9d83b523cbe47f97d8a32e4f6c8e6ed6bbab
+0x614d75c97d633f562519939533132701263c35d3
+0xcba001e6963ff82108523aefafa4aa197d9b485f
+0x2e796a01c13e38f4453113c04610ac9608cc3eaf
+0xaaa1f36faf5a58c059046db58c38b8f272c6a514
+0xcb241cb80aedda6b7627a7380bc7953d6363fe6d
+0xc0174bad2848698d39138729e05a0eeb6c19edcf
+0x7892c84b96b971bc47cb66709f40e2ee2ef851a8
+0x9374165dc45b5e48d7bbc403fa1b47df7fe20ce6
+0xb602578ab785c72f67f5ed9e7aaf9454280a1e56
+0x79407abb32ae76830f86c9570ad118acca9236df
+0x7c74c25fc014ead619f2b47a9e3bc56563d19db2
+0x164b80d3cb77f5ef232890a6f2a85b432bdbe006
+0x8eceb88e640072be425242d1e996878ad7f362d6
+0x79d8f39fdf6f1f7e8b92741d22d3bea034bb2725
+```
+![Capture d’écran 2024-05-27 à 14 23 51](https://github.com/battletron58/fork.md/assets/170870109/6d15473f-b3c3-4f50-935a-757f339265b3)
+![Capture d’écran 2024-05-27 à 14 23 45](https://github.com/battletron58/fork.md/assets/170870109/62272c26-ea22-4645-b687-255fa5dd1fea)
+![Capture d’écran 2024-05-27 à 14 23 41](https://github.com/battletron58/fork.md/assets/170870109/06dd4d58-4d0c-4352-bbb2-89c3cc3131e7)
+![Capture d’écran 2024-05-27 à 14 23 27](https://github.com/battletron58/fork.md/assets/170870109/5e7345e8-9529-4b68-ac8b-49341b7b0b29)
+![Capture d’écran 2024-05-27 à 14 23 21](https://github.com/battletron58/fork.md/assets/170870109/6df93835-3fb9-4ebf-9efc-de1943f9eaba)
+
+
