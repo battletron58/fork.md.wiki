@@ -175,7 +175,7 @@ etc...
 
 
 #CLUSTER 3
-The first 16 addresses of the cluster share the same Binance deposit address 0x80EEd1A8AEf14e314abDC9526cc68311b1F521D3. The rest are linked to numerous addresses of the cluster, multiple times.
+
 
 ```
 0x151a4b4cfe8919a424571dce0e2f6dd6858a1049
@@ -237,4 +237,40 @@ You can rewrite  all his wallets like that, because he linked them all in the en
 ![Capture d’écran 2024-05-27 à 02 34 27](https://github.com/battletron58/fork.md/assets/170870109/83b7b2b4-1256-4ac1-88a4-14628fbda656)
 ![Capture d’écran 2024-05-27 à 02 34 16](https://github.com/battletron58/fork.md/assets/170870109/db8265b9-fb22-4246-9c42-bdf59619dd80)
 
+# CLUSTER 4
 
+The first 16 addresses of the cluster share the same deposit address 0x80EEd1A8AEf14e314abDC9526cc68311b1F521D3. The rest are linked to numerous addresses of the cluster, multiple times.
+
+```
+0x8dcea5acb52e0399c32d76da9ed044214c3d0058
+0x4f81573a58b1f2a1c188dc380d75c0c64e8b083a
+0xff2824ffb44e9aee20ab2f45c8e3cede78eb6ac3
+0x6012b75b1349e1016907bba9c2991965fba9a583
+0x1dec5b77a64bce04a23bdb342dc4d7df7b052666
+0xce0b24cb42bfc3c9961477a9377c2e039be60544
+0x13f8a645731536794055605ec557bad8a0e2e99b
+0x7bff8869ffaf2e81bf98a7673f75ec1e60e20b82
+0x1e3b689cf7ef8961a65eb7b15858da72edaa0ec0
+0x8a570a1b9fcc80f076f6a3d344dcf22a2651bd17
+0x92c319048f390b3bb3d7aa8820e5314b37a7bb57
+0x5b69090e909487f7932d3465e402b304f38434fd
+0xd2b74eb8aa866da2d53e1d4607fb089eee1a1e3e
+0x772b5f9785d7bf2684731f0be72d973914eb4d10
+0x5cf6ed65242c2057564e8a17a2bf89590280c5c3
+0x86a74490d015debc5431ead298cda1e276095c71
+0x3701dd8b968f5ea94e335adeb3e0aff4b14aeb54
+0x9c3c471244b4c4c49c8de2a83d2cd1471ae08557
+0x6afb8f3dc95ded90fbc8366c0291198056f8b7c9
+0x4888c5ed91289e099059570154e322da1516d06f
+0x56876c52e83b36800d6d508e2edbb6a54195dcca
+0x92059ae1034ab2be7d213663b5fcb987e138c11f
+0xfafb9e03fd91d7d05e1867beb08a443f3daf136e
+0x9260feb5c7c30d087fb5e2d61d49b679ad8232fb
+0x3a5df16ca9335c564306519d55aacf62f9690208
+0x54b4950c4f3d456919492b719fc39d25f2f6e84b
+0x961dcf3ea60a99da9ad02af5cb97623e3eb1a716
+0xe09035250e82e9a8685d8975e0a98937f66bed2f
+0x7a8bf7cb5730dbf114777826ae7001aec32b136a
+0xd9975d1307416578179fbb518ac9f433bdd9384f
+0x4b77bc486a7f7a3bbaf1529206ed52174d013ba6
+```
