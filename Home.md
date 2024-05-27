@@ -497,8 +497,60 @@ The rest are linked to numerous addresses of the cluster for the last one
 
 ## CLUSTER 9
 
-Th addresses of the cluster share the same Binance deposit address . 
+Th addresses of the cluster share the same OKX deposit address 0xCd43163B262baA8f852ff421579C822f9AD34620. 
 
 The rest are linked to numerous addresses of the cluster for the last one 
+
+```
+0x0a6f26e529d1062b583c302ee17c590200f1d1f0
+0x6f4987cfee2d8e0c27b0fdbcdce155fa02eceb43
+0x4ff7bd2753bafc36b9af9057f9dd4914c80dfa06
+0xae3a7439e97650c471a175dc4bdcd4c5aa99e5f9
+0x40a2696256a94b811546c6c8f9abd7c2d27a7391
+0x66c8bbf16231777e528c53009644a4416a85538f
+0x6ea90380de962ccb2d81856118e1ff6e0b5cc431
+0xfae78ae35e1040cce4357313498fc1073114d6f5
+0x22f6f12927a649f960001259853c7805b40c6705
+0x3824831aeed8c9227f9876246a39e03e37de973a
+0x9a582f5f0529acfaf49d72e2506a23d0c88ec158
+0x1abaea61ee07fc640d9e3e26464dfb2fd626026c
+0x15eb994dfe82a95d7c8050eb6837837d02d4eff1
+0x0f26b070946e8c9ab7253937adc280d60ae75ffa
+0xf7d4f68c508dbe9cb0e4b88100358cdf4e97d084
+0xafbfd11c1272fbe47af40bd0145c9d5348745e97
+0x30cab9a7381863905093aa3578c7db87d054c93c
+0xf74a4eec5df2eb1f8cfd85b29bb5941ee2ee724d
+0xe95a2f42a8b2d623424f26f9596e7cc97e63899a
+0x9c82d812c1096af30507fc841a76a19a98576a31
+0x85f60809a8b30e6183e2f8b1a4149d7172235c23
+0x95bd9e3f3e87bad897316efc9b305954e58e1509
+0x18306ecb2a3614c9f747efc9cfa0ca2a2bf06232
+0x7366bbf1c1726d634166b014273c41b14115191a
+0xa175a3984bfb1adaf554d0d3a23b7d058eca27e6
+0x79d70babc9507240cdac73466303bd5b1d4608b5
+0x7dbbe17efa9d134effe96dc47eb11f826a3d3439
+0x56421d7a262bd2e535ad694e8aec58d6f17934f1
+0x2cef6f5952b6dde99ce4dfc991829226907e56e5
+0x83d8deb741c107bf678ebb3c5d3b2358506a92d0
+
+0x70392a360e516d73b0245b51160f275f3dcb8c7b
+```
+![Capture d’écran 2024-05-27 à 21 01 58](https://github.com/battletron58/fork.md/assets/170870109/6080e7ca-03b4-41bb-a5e7-d722f424c628)
+![Capture d’écran 2024-05-27 à 21 04 45](https://github.com/battletron58/fork.md/assets/170870109/c6e38681-b746-4826-af9a-f6207035347b)
+![Capture d’écran 2024-05-27 à 21 04 40](https://github.com/battletron58/fork.md/assets/170870109/e9d65c53-5073-4f80-b017-bbe1bb34f93b)
+![Capture d’écran 2024-05-27 à 21 04 35](https://github.com/battletron58/fork.md/assets/170870109/856cc557-1d8f-4d80-afcd-90c209bdd1f2)
+![Capture d’écran 2024-05-27 à 21 04 28](https://github.com/battletron58/fork.md/assets/170870109/70a81e65-cf79-4a40-9d81-5274f4553a59)
+![Capture d’écran 2024-05-27 à 21 04 24](https://github.com/battletron58/fork.md/assets/170870109/097cb726-87e8-4cdc-85b5-8c59d406504a)
+![Capture d’écran 2024-05-27 à 21 04 19](https://github.com/battletron58/fork.md/assets/170870109/c01fe178-fccd-45ef-89e2-6a2946748f2b)
+![Capture d’écran 2024-05-27 à 21 04 14](https://github.com/battletron58/fork.md/assets/170870109/674a7c6e-6c48-47b4-9d2c-5f64fafd2cf1)
+![Capture d’écran 2024-05-27 à 21 03 59](https://github.com/battletron58/fork.md/assets/170870109/485be8a9-6494-4fe4-9a22-73fe40b49521)
+![Capture d’écran 2024-05-27 à 21 03 54](https://github.com/battletron58/fork.md/assets/170870109/1590552d-ffd1-4aba-a1db-ed1fc5eed7e6)
+![Capture d’écran 2024-05-27 à 21 03 47](https://github.com/battletron58/fork.md/assets/170870109/a79564a7-08e1-41a8-b8f8-657ffa79c071)
+![Capture d’écran 2024-05-27 à 21 03 42](https://github.com/battletron58/fork.md/assets/170870109/b24109dc-1603-4a52-bca4-160e96e66142)
+![Capture d’écran 2024-05-27 à 21 03 38](https://github.com/battletron58/fork.md/assets/170870109/415ec2f1-cdb5-4cd2-aab9-c139aae030d4)
+![Capture d’écran 2024-05-27 à 21 03 34](https://github.com/battletron58/fork.md/assets/170870109/3458cfb9-a202-4dbf-8253-3ff76c45ce68)
+![Capture d’écran 2024-05-27 à 21 03 30](https://github.com/battletron58/fork.md/assets/170870109/d170a741-e535-448a-ae3f-9a0ab2faac5f)
+![Capture d’écran 2024-05-27 à 21 03 26](https://github.com/battletron58/fork.md/assets/170870109/351d496d-8e6d-4da6-8f1e-879e2921c018)
+![Capture d’écran 2024-05-27 à 21 03 22](https://github.com/battletron58/fork.md/assets/170870109/aad54949-ec11-4c22-aede-c4a6a4099ec8)
 
 
